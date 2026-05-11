@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/autoload/game_manager.gd" id="1_gm"]
+[ext_resource type="Script" path="res://scripts/autoload/save_manager.gd" id="2_sm"]
+[ext_resource type="Script" path="res://scripts/autoload/event_bus.gd" id="3_eb"]
+[ext_resource type="Script" path="res://scripts/autoload/audio_manager.gd" id="4_am"]
+[ext_resource type="Script" path="res://scripts/autoload/time_manager.gd" id="5_tm"]
+
+[node name="Main" type="Node"]
+
+[node name="GameManager" type="Node"]
+script = ExtResource("1_gm")
+
+[node name="SaveManager" type="Node" parent="."]
+script = ExtResource("2_sm")
+
+[node name="EventBus" type="Node" parent="."]
+script = ExtResource("3_eb")
+
+[node name="AudioManager" type="Node" parent="."]
+script = ExtResource("4_am")
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="AudioManager"]
+volume_db = -0.7
+
+[node name="SFXPlayer" type="AudioStreamPlayer" parent="AudioManager"]
+volume_db = -3.0
+
+[node name="TimeManager" type="Node" parent="."]
+script = ExtResource("5_tm")
+
+[node name="DayNightOverlay" type="ColorRect" parent="TimeManager"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.2, 0.2, 0.4, 0.3)
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="Farm" type="Node2D" parent="World"]
+
+[node name="UI" type="CanvasLayer" parent="."]

@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://ctimesys001"]
+
+[ext_resource type="Script" path="res://scripts/systems/time_manager.gd" id="1_timesys"]
+
+[sub_resource type="StyleBoxFlat" id="1_daynight"]
+bg_color = Color(0.2, 0.2, 0.4, 0.3)
+
+[node name="TimeManager" type="Node2D"]
+script = ExtResource("1_timesys")
+
+[node name="DayNightOverlay" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.2, 0.2, 0.4, 0.3)

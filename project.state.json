@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "project": "Lineage Valley",
+  "started": "2026-05-11T18:35:00Z",
+  "status": "active",
+  "engine": "Godot 4.2+",
+  "totalPhases": 6,
+  "currentPhase": 1,
+  "phases": {
+    "1": {
+      "name": "Core Prototype",
+      "tasks": [
+        {"id": "p1-godot-setup", "name": "Godot Project Setup", "status": "completed", "assigned": "agent-core-dev", "completedAt": "2026-05-11T18:40:00Z"},
+        {"id": "p1-character", "name": "Character & Movement", "status": "in_progress", "assigned": null},
+        {"id": "p1-tilemap", "name": "TileMap System", "status": "pending", "assigned": null},
+        {"id": "p1-time", "name": "Time System", "status": "pending", "assigned": null},
+        {"id": "p1-aging", "name": "Aging & Death", "status": "pending", "assigned": null},
+        {"id": "p1-farming", "name": "Farming Profession", "status": "pending", "assigned": null},
+        {"id": "p1-save", "name": "Save/Load System", "status": "pending", "assigned": null}
+      ],
+      "complete": false
+    },
+    "2": {"name": "Family System", "tasks": [], "complete": false},
+    "3": {"name": "Professions", "tasks": [], "complete": false},
+    "4": {"name": "World & NPCs", "tasks": [], "complete": false},
+    "5": {"name": "Sailing", "tasks": [], "complete": false},
+    "6": {"name": "Polish", "tasks": [], "complete": false}
+  },
+  "assets": {
+    "characters": {"status": "pending", "progress": 0},
+    "tilesets": {"status": "pending", "progress": 0},
+    "items": {"status": "pending", "progress": 0},
+    "ui": {"status": "pending", "progress": 0},
+    "music": {"status": "pending", "progress": 0},
+    "sfx": {"status": "pending", "progress": 0}
+  },
+  "agents": {
+    "core-dev": {"status": "idle", "currentTask": null, "lastUpdate": null},
+    "pixel-art": {"status": "idle", "currentTask": null, "lastUpdate": null}
+  },
+  "completeness": {
+    "code": "5%",
+    "art": "0%",
+    "audio": "0%",
+    "overall": "2%"
+  },
+  "nextTask": "p1-character"
+}
